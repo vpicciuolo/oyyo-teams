@@ -40,6 +40,10 @@ Browse [all 50 specialised team presets](docs/SPECIALIST-TEAMS.md). A compatible
 
 Configuration changes apply to future assignments; a run keeps its selected configuration snapshot. A team can use one model across several role passes or assign different eligible models. More roles do not automatically improve every answer.
 
+### Teams and groups
+
+A group brings together people with common access needs. A team brings together the people and specialists responsible for an outcome. The enterprise preview illustrates how a team can use shared resources, assign work and route decisions to a reviewer.
+
 ## Collaboration flow
 
 ```mermaid
